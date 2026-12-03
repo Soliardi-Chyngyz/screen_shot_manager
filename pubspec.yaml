@@ -1,0 +1,13 @@
+name: screen_shot_manager
+description: Shared Flutter screenshot capture mixin.
+repository: https://github.com/Soliardi-Chyngyz/screen_shot_manager
+version: 0.1.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.2
